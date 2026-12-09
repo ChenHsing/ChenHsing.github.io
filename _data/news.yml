@@ -4,8 +4,11 @@
 # ============================================================
 
 items:
-  - date: "Oct 2026"
-    text: "🎈Achieved **1500+** citations on Google Scholar and an h-index of **19**."
+  - date: "Dec 2026"
+    text: "Wan Team released [HappyWan](https://www.happywan.cn/), supporting up to 45-second single-take video generation with 70 multimodal references. Feel free to try it out!"
+
+  - date: "Dec 2026"
+    text: "🎈Achieved **1600+** citations on Google Scholar and an h-index of **20**."
 
   - date: "Aug 2026"
     text: "Wan Team released [Wan 3.0](https://create.wan.video/). Feel free to try it out!"
